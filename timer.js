@@ -4,7 +4,7 @@ const hours = document.querySelector(".hours");
 const minutes = document.querySelector(".minutes");
 const seconds = document.querySelector(".seconds");
 
-const targetDate = "27 April 2025";
+const targetDate = "1 Dec 2025";
 
 function counting(){
     const reachingDate = new Date(targetDate)
